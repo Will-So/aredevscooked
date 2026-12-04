@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-03T10:07:14.993323+00:00"
+    "last_updated": "2026-12-04T16:52:43.985968+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -32993,6 +32993,167 @@
         "Anthropic": {
           "total_technical_jobs": 375,
           "collection_date": "2026-12-03",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 81.7053003084,
+        "date": "2026-11-13"
+      },
+      "total_indeed_index": {
+        "value": 106.2343235213,
+        "date": "2026-11-13"
+      }
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T16:52:43.985926+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1438.8,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 67.08,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 13.18,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2546.0,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 913.9,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.22,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 731.56,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230339,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.hcltech.com/investors/financial-results-quarter-ended-september-30-2026"
+          ],
+          "source_url": "https://www.hcltech.com/investors/financial-results-quarter-ended-september-30-2026",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 88835,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYBJ78Wt0awGS3v_QtIPzEia7lxLeV8d3zV09e2EOOWo4M_KCg1dVx0t68Zv5Z_u_y2DnrCEVGA2SwZl6Kp8vz8WeiIwaFspHBj1YwxqIbS9q-1GzatbA0Mr_K3GN66Unz9PVHQz0AT2RjFVCUve6EXN_rQSjc0UKHKuViCHvtBihjQqKhrPN3dQcHNVdUDCXPIcueu9cCac7HlXnz"
+          ],
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYBJ78Wt0awGS3v_QtIPzEia7lxLeV8d3zV09e2EOOWo4M_KCg1dVx0t68Zv5Z_u_y2DnrCEVGA2SwZl6Kp8vz8WeiIwaFspHBj1YwxqIbS9q-1GzatbA0Mr_K3GN66Unz9PVHQz0AT2RjFVCUve6EXN_rQSjc0UKHKuViCHvtBihjQqKhrPN3dQcHNVdUDCXPIcueu9cCac7HlXnz",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/1058290/000105829026000021/ctsh-20260930.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1058290/000105829026000021/ctsh-20260930.htm",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 332542,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/1068254/000106825426000045/infy-20260930.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1068254/000106825426000045/infy-20260930.htm",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 598056,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.newsbytesapp.com/images/l144_23071791457774.jpg"
+          ],
+          "source_url": "https://www.newsbytesapp.com/images/l144_23071791457774.jpg",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 152206,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.insights.techmahindra.com/images/q2-fy27-pr-banner.jpg"
+          ],
+          "source_url": "https://www.insights.techmahindra.com/images/q2-fy27-pr-banner.jpg",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXysd7-N2fQ0wj9gD_xJIBaeZ94f_fdiQQBRAI2BxuSHYvaP8Zsswumy9QAF9Ow2ckcHqRYFk5e0Y1VhCvuvgQwMcSytRs1ryvObFtPI62fFVnLrsgfalpuz5KJGuEuT1uBFbxD2w_cc5rLi_8gLEYgsbLBTrUf7XkCZ9oHVuWbRLPCJaKbPbOlOYWRw8qzcqtvD58_W10jRhkHGBbfX55d9Ss9Zw="
+          ],
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXysd7-N2fQ0wj9gD_xJIBaeZ94f_fdiQQBRAI2BxuSHYvaP8Zsswumy9QAF9Ow2ckcHqRYFk5e0Y1VhCvuvgQwMcSytRs1ryvObFtPI62fFVnLrsgfalpuz5KJGuEuT1uBFbxD2w_cc5rLi_8gLEYgsbLBTrUf7XkCZ9oHVuWbRLPCJaKbPbOlOYWRw8qzcqtvD58_W10jRhkHGBbfX55d9Ss9Zw=",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/edgar/browse/?CIK=789019"
+          ],
+          "source_url": "https://www.sec.gov/edgar/browse/?CIK=789019",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm",
+          "confidence": "high"
+        },
+        "Amazon": {
+          "headcount": 355000,
+          "data_date": "2026-12-01",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001018724/000101872426000030/amzn-20260930.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001018724/000101872426000030/amzn-20260930.htm",
+          "confidence": "medium"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 346,
+          "collection_date": "2026-12-04",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
