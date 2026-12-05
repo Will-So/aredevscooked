@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-04T16:52:43.985968+00:00"
+    "last_updated": "2026-12-05T17:02:36.968783+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -33154,6 +33154,158 @@
         "Anthropic": {
           "total_technical_jobs": 346,
           "collection_date": "2026-12-04",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 81.7053003084,
+        "date": "2026-11-13"
+      },
+      "total_indeed_index": {
+        "value": 106.2343235213,
+        "date": "2026-11-13"
+      }
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T17:02:36.968763+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1438.8,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 66.02,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 12.95,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2546.0,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 913.9,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.2,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 728.08,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230000,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.hcltech.com/investors/key-facts-and-data"
+          ],
+          "source_url": "https://www.hcltech.com/investors/key-facts-and-data",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 88835,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.10tracker.com/ltm-q2-earnings-net-profit-falls-5-dividend-approved/"
+          ],
+          "source_url": "https://www.10tracker.com/ltm-q2-earnings-net-profit-falls-5-dividend-approved/",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://investors.cognizant.com/News/news-releases/news-release-details/2026/Cognizant-Reports-Third-Quarter-2026-Results/default.aspx"
+          ],
+          "source_url": "https://investors.cognizant.com/News/news-releases/news-release-details/2026/Cognizant-Reports-Third-Quarter-2026-Results/default.aspx",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 328062,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.stock-analysis-on.net/NYSE/Company/Infosys-Ltd/Employees"
+          ],
+          "source_url": "https://www.stock-analysis-on.net/NYSE/Company/Infosys-Ltd/Employees",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 598056,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.tcs.com/investor-relations/financial-statements-and-quarterly-results"
+          ],
+          "source_url": "https://www.tcs.com/investor-relations/financial-statements-and-quarterly-results",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 152206,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.stockanalysis.com/stocks/techm/employees/"
+          ],
+          "source_url": "https://www.stockanalysis.com/stocks/techm/employees/",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.wipro.com/content/dam/nexus/en/newsroom/press-releases/2023/wipro-press-conference-q2-fy-2023-2024-1896x590.jpg"
+          ],
+          "source_url": "https://www.wipro.com/content/dam/nexus/en/newsroom/press-releases/2023/wipro-press-conference-q2-fy-2023-2024-1896x590.jpg",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/789019/000078901926000034/msft-20260630.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/789019/000078901926000034/msft-20260630.htm",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/edgar/browse/?CIK=320193"
+          ],
+          "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
+          "confidence": "high"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/edgar/searchedgar/companysearch"
+          ],
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 372,
+          "collection_date": "2026-12-05",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
