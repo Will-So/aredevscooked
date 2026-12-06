@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-05T17:02:36.968783+00:00"
+    "last_updated": "2026-12-06T16:59:03.053302+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -33306,6 +33306,158 @@
         "Anthropic": {
           "total_technical_jobs": 372,
           "collection_date": "2026-12-05",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 81.7053003084,
+        "date": "2026-11-13"
+      },
+      "total_indeed_index": {
+        "value": 106.2343235213,
+        "date": "2026-11-13"
+      }
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:59:03.053275+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1438.8,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 66.02,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 12.95,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2546.0,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 913.9,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.2,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 728.08,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230339,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.thefinancialexpress.com/industry/hcltech-headcount-grows-6450-in-q2-4581457/"
+          ],
+          "source_url": "https://www.thefinancialexpress.com/industry/hcltech-headcount-grows-6450-in-q2-4581457/",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 87958,
+          "data_date": "2025-12-31",
+          "source_urls": [
+            "https://www.businesswire.com/news/home/20260119293121/en/LTM-Q3-Growth-Driven-by-Strong-AI-Momentum"
+          ],
+          "source_url": "https://www.businesswire.com/news/home/20260119293121/en/LTM-Q3-Growth-Driven-by-Strong-AI-Momentum",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000030/ctsh-20260930.htm"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000030/ctsh-20260930.htm",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 332542,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.livemint.com/companies/news/infosys-headcount-rises-by-4-480-in-q2fy27-freshers-hiring-crosses-8-000-check-details-11729749176315.html"
+          ],
+          "source_url": "https://www.livemint.com/companies/news/infosys-headcount-rises-by-4-480-in-q2fy27-freshers-hiring-crosses-8-000-check-details-11729749176315.html",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 598056,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.peoplesmatters.in/news/tcs-q2-net-profit-jumps-15-pc-to-rs-13884-cr-adds-4258-employees-38290"
+          ],
+          "source_url": "https://www.peoplesmatters.in/news/tcs-q2-net-profit-jumps-15-pc-to-rs-13884-cr-adds-4258-employees-38290",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 152206,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://insights.techmahindra.com/styles/inner01/s3/images/ir-banner.jpg?h=34bbd072"
+          ],
+          "source_url": "https://insights.techmahindra.com/styles/inner01/s3/images/ir-banner.jpg?h=34bbd072",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.thehindubusinessline.com/info-tech/wipro-headcount-falls-by-6716-in-q2-campus-hiring-mainly-in-q4/article68755317.ece"
+          ],
+          "source_url": "https://www.thehindubusinessline.com/info-tech/wipro-headcount-falls-by-6716-in-q2-campus-hiring-mainly-in-q4/article68755317.ece",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/edgar/browse/?CIK=0000789019"
+          ],
+          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0000789019",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000320193/000032019326000108/aapl-20260926.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000320193/000032019326000108/aapl-20260926.htm",
+          "confidence": "high"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 355,
+          "collection_date": "2026-12-06",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
