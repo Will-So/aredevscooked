@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-12T01:24:11.925432+00:00"
+    "last_updated": "2026-12-12T23:57:35.659911+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -34100,31 +34100,35 @@
     },
     "2026-12-12": {
       "date": "2026-12-12",
-      "timestamp": "2026-12-12T01:24:11.925404+00:00",
+      "timestamp": "2026-12-12T23:57:35.659861+00:00",
       "stock_prices": {
         "HCLTech": {
-          "price": 1556.5,
+          "price": 1536.1,
           "ticker": "HCLTECH.NS"
         },
         "Cognizant": {
-          "price": 62.67,
+          "price": 61.42,
           "ticker": "CTSH"
         },
         "Infosys": {
-          "price": 13.02,
+          "price": 12.88,
           "ticker": "INFY"
         },
         "TCS": {
-          "price": 2670.1,
+          "price": 2646.6,
           "ticker": "TCS.NS"
         },
         "Tech Mahindra": {
-          "price": 947.8,
+          "price": 955.5,
           "ticker": "TECHM.NS"
         },
         "Wipro": {
-          "price": 2.17,
+          "price": 2.19,
           "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 705.29,
+          "ticker": "SPY"
         }
       },
       "headcounts": {
@@ -34135,7 +34139,7 @@
             "https://www.hcltech.com/investors/quarter-results"
           ],
           "source_url": "https://www.hcltech.com/investors/quarter-results",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "LTIMindtree": {
           "headcount": 88835,
@@ -34144,7 +34148,7 @@
             "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWoEoaP3SaNXUJTRpD_6zp7G_9qSz0tzHiS49jNHBI-r0dJaS5waPFXpM7n4N9fmHyvBAwW5MV1d2BbEg1oJLqgz1fPyr17Ep4xFI1jP5W-S9HjhxYH5qRwR6RgaALfSYe0ZWLGs1DGOgNT65343vhl_V90UkYnC8NGYWU3ml6Dwsclk4I7-4ZBZKDeuaC_17abza3Bj6TlrREhvi_"
           ],
           "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWoEoaP3SaNXUJTRpD_6zp7G_9qSz0tzHiS49jNHBI-r0dJaS5waPFXpM7n4N9fmHyvBAwW5MV1d2BbEg1oJLqgz1fPyr17Ep4xFI1jP5W-S9HjhxYH5qRwR6RgaALfSYe0ZWLGs1DGOgNT65343vhl_V90UkYnC8NGYWU3ml6Dwsclk4I7-4ZBZKDeuaC_17abza3Bj6TlrREhvi_",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Cognizant": {
           "headcount": 359900,
@@ -34153,7 +34157,7 @@
             "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/exhibit9939302026.pdf"
           ],
           "source_url": "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/exhibit9939302026.pdf",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Infosys": {
           "headcount": 332542,
@@ -34162,7 +34166,7 @@
             "https://www.infosys.com/investors/faq.html"
           ],
           "source_url": "https://www.infosys.com/investors/faq.html",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "TCS": {
           "headcount": 598056,
@@ -34171,7 +34175,7 @@
             "https://www.tcs.com/content/dam/global-tcs/en/images/investors/tcs-house-hero-image-web.jpg"
           ],
           "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/investors/tcs-house-hero-image-web.jpg",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Tech Mahindra": {
           "headcount": 152206,
@@ -34180,7 +34184,7 @@
             "https://www.stocktitan.net/news/TECHM/audited-consolidated-financial-results-for-the-second-quarter-and-half-bp609c1k8542.html"
           ],
           "source_url": "https://www.stocktitan.net/news/TECHM/audited-consolidated-financial-results-for-the-second-quarter-and-half-bp609c1k8542.html",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Wipro": {
           "headcount": 236328,
@@ -34189,7 +34193,7 @@
             "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg"
           ],
           "source_url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Microsoft": {
           "headcount": 223000,
@@ -34198,7 +34202,7 @@
             "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000034/msft-20260630.htm"
           ],
           "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000034/msft-20260630.htm",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Meta": {
           "headcount": 66775,
@@ -34207,7 +34211,7 @@
             "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
           ],
           "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Apple": {
           "headcount": 167000,
@@ -34216,7 +34220,7 @@
             "https://www.sec.gov/Archives/edgar/data/320193/000032019326000106/aapl-20260926.htm"
           ],
           "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000106/aapl-20260926.htm",
-          "confidence": "high"
+          "confidence": "unknown"
         },
         "Amazon": {
           "headcount": 350000,
@@ -34225,7 +34229,7 @@
             "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq7-I5i_pEmPvU4w-W4fvZQYy_zbNz1ly793ICeWcSkfS6HACSxliIMKMmEJmNkbL_dv9yBdoGDQ350qs89fyCB0MZMu4Zlsyz4rQs66MJKaVhrsaON_gqrcFJtZi65GHeGn_ZJrzzHSK1"
           ],
           "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq7-I5i_pEmPvU4w-W4fvZQYy_zbNz1ly793ICeWcSkfS6HACSxliIMKMmEJmNkbL_dv9yBdoGDQ350qs89fyCB0MZMu4Zlsyz4rQs66MJKaVhrsaON_gqrcFJtZi65GHeGn_ZJrzzHSK1",
-          "confidence": "medium"
+          "confidence": "unknown"
         },
         "NVIDIA": {
           "headcount": 42000,
@@ -34234,7 +34238,7 @@
             "https://www.sec.gov/edgar/browse/?CIK=0001045810"
           ],
           "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001045810",
-          "confidence": "high"
+          "confidence": "unknown"
         }
       },
       "job_postings": {
