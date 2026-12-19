@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-18T14:54:29.107189+00:00"
+    "last_updated": "2026-12-19T14:01:09.309271+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -35050,6 +35050,167 @@
         "Anthropic": {
           "total_technical_jobs": 352,
           "collection_date": "2026-12-18",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 82.4296010714,
+        "date": "2026-12-11"
+      },
+      "total_indeed_index": {
+        "value": 107.4717310339,
+        "date": "2026-12-11"
+      }
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19T14:01:09.309217+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1446.1,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 59.71,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 12.01,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2540.0,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 960.8,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.1,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 727.39,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230339,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.hcltech.com/investors/financial-results-q2-fy27"
+          ],
+          "source_url": "https://www.hcltech.com/investors/financial-results-q2-fy27",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 87950,
+          "data_date": "2026-03-31",
+          "source_urls": [
+            "https://www.ltm.com"
+          ],
+          "source_url": "https://www.ltm.com",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://investors.cognizant.com/Financials/quarterly-results/default.aspx"
+          ],
+          "source_url": "https://investors.cognizant.com/Financials/quarterly-results/default.aspx",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 332542,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.infosys.com"
+          ],
+          "source_url": "https://www.infosys.com",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 584519,
+          "data_date": "2026-03-31",
+          "source_urls": [
+            "https://www.tcs.com/content/dam/global-tcs/en/images/home/hero-carousel/ir-annocement.png"
+          ],
+          "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/home/hero-carousel/ir-annocement.png",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 152206,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.stockanalysis.com/stocks/techm/employees/"
+          ],
+          "source_url": "https://www.stockanalysis.com/stocks/techm/employees/",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q2fy27.pdf"
+          ],
+          "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q2fy27.pdf",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000035/msft-20260630.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000035/msft-20260630.htm",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+          ],
+          "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg",
+          "confidence": "high"
+        },
+        "Amazon": {
+          "headcount": 350000,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK16dMZMTD_y8omV6OrCx2mgF5ensO3Nwdvb3-M37ePaHeNsK2EQr6nMWN415H9rCS7Nqyf2woC-LCgp_WeFLIjwsudSnq4jA8QO_NVg5By6qWpj-g-e8SSwT3aFbDgTpz8-2AFsJmoiQrIR7TdiROOM0CuY8="
+          ],
+          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK16dMZMTD_y8omV6OrCx2mgF5ensO3Nwdvb3-M37ePaHeNsK2EQr6nMWN415H9rCS7Nqyf2woC-LCgp_WeFLIjwsudSnq4jA8QO_NVg5By6qWpj-g-e8SSwT3aFbDgTpz8-2AFsJmoiQrIR7TdiROOM0CuY8=",
+          "confidence": "medium"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 351,
+          "collection_date": "2026-12-19",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
