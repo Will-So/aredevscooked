@@ -1,42 +1,40 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19T14:01:09.289254+00:00",
+    "last_updated": "2026-12-20T14:21:31.741601+00:00",
     "collection_status": "success"
   },
   "low_end": {
     "headcount": {
       "companies": {
         "HCLTech": {
-          "current": 230339,
+          "current": 230300,
           "data_date": "2026-09-30",
-          "source_url": "https://www.hcltech.com/investors/financial-results-q2-fy27",
+          "source_url": "https://www.livemint.com/lm-img/img/2026/10/12/382x214/HCL_Tech_Q2_1791806237133_FVBw_1791806237494_voEz_f5090df3-e65a-4371-87e1-f8b452ac016a_V4yx.png",
           "additional_source_urls": [
-            "https://www.thehindubusinessline.com/info-tech/hcltech-headcount-rises-to-230339-in-q2-fy27-attrition-at-128/article68745505.ece"
+            "https://www.livemint.com/market/markethome/hcl-tech-q2-result-2026-dividend-pat-jumps-21-to-5132-cr-declares-12-dividend-adds-6-450-employees-11791806237133.html"
           ],
-          "notes": "Q2 FY27 earnings release reporting total employee count of 230,339 as of September 30, 2026.",
+          "notes": "Q2 FY27 headcount stands at approximately 230,300 (~2.30 lakh as of September 30, 2026 following an increase of 6,450 employees in Q2).",
           "source_urls": [
-            "https://www.hcltech.com/investors/financial-results-q2-fy27"
+            "https://www.livemint.com/lm-img/img/2026/10/12/382x214/HCL_Tech_Q2_1791806237133_FVBw_1791806237494_voEz_f5090df3-e65a-4371-87e1-f8b452ac016a_V4yx.png"
           ],
           "changes": {
             "1_year_ago": {
-              "value": 3960,
-              "pct": 1.75,
+              "value": 3921,
+              "pct": 1.73,
               "badge": "neutral",
-              "source_url": "https://www.hcltech.com/investors/financial-results-q3-fy26",
+              "source_url": "https://www.financialexpress.com/business/industry-hcltech-q3-results-from-fy26-guidance-to-attrition-rate-5-key-takeaways-3715891/",
               "additional_source_urls": [
-                "https://analyticsindiamag.com/hcltech-cuts-net-jobs-adds-2852-freshers-in-q3-as-revenue-jumps-13/"
+                "https://peoplematters.in/news/hcltech-workforce-dips-in-q3fy26-adds-nearly-2900-freshers-40439"
               ],
               "baseline_headcount": 226379,
               "baseline_date": "2025-12-31"
             },
             "q1_2023": {
-              "value": 4395,
-              "pct": 1.95,
+              "value": 4356,
+              "pct": 1.93,
               "badge": "neutral",
-              "source_url": "https://www.hcltech.com/investors/financial-results-q4-fy23",
-              "additional_source_urls": [
-                "https://hcltech.imgix.net/sites/default/files/press-release/page-image/2023-05/Thumnails_Corporate_280223.jpg"
-              ],
+              "source_url": "https://www.hcltech.com/press-releases/hcltech-reports-strong-annual-growth",
+              "additional_source_urls": [],
               "baseline_headcount": 225944,
               "baseline_date": "2023-03-31"
             },
@@ -44,75 +42,77 @@
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.hcltech.com/investors/financial-results-q2-fy27",
+              "source_url": "https://www.livemint.com/market/markethome/hcl-tech-q2-result-2026-dividend-pat-jumps-21-to-5132-cr-declares-12-dividend-adds-6-450-employees-11791806237133.html",
               "additional_source_urls": [],
-              "baseline_headcount": 230339,
-              "baseline_date": "2026-11-19"
+              "baseline_headcount": 230300,
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "LTIMindtree": {
           "current": 87950,
           "data_date": "2026-03-31",
-          "source_url": "https://www.ltm.com",
+          "source_url": "https://www.ltm.com/content/dam/ltimcorporatewebsite/annual-report-2026/banner-mob.webp",
           "additional_source_urls": [
-            "https://en.wikipedia.org/wiki/LTIMindtree"
+            "https://www.upstox.com/news/business-news/ltm-q4-earnings-net-profit-soars-23-yoy-to-rs-1392-crore-revenue-up-15-dividend-recommended/"
           ],
-          "notes": "Total employees stood at 87,950 at the end of FY26 (ended March 31, 2026).",
+          "notes": "Q4 FY26 earnings release and Annual Report 2026 report total employee count at 87,950 as of March 31, 2026.",
           "source_urls": [
-            "https://www.ltm.com"
+            "https://www.ltm.com/content/dam/ltimcorporatewebsite/annual-report-2026/banner-mob.webp"
           ],
           "changes": {
             "1_year_ago": {
-              "value": -8,
-              "pct": -0.01,
+              "value": 1150,
+              "pct": 1.32,
               "badge": "neutral",
-              "source_url": "https://www.ltm.com",
-              "additional_source_urls": [],
-              "baseline_headcount": 87958,
-              "baseline_date": "2025-12-31"
+              "source_url": "https://www.businesswire.com/news/home/20250116674681/en/LTIMindtree-Delivers-1.8-QoQ-and-5.6-YoY-Revenue-Growth-in-CC",
+              "additional_source_urls": [
+                "https://www.bwbusinessworld.com/article/ltimindtree-q3-fy25-net-profit-drops-7-despite-record-order-inflow-548174"
+              ],
+              "baseline_headcount": 86800,
+              "baseline_date": "2024-12-31"
             },
             "q1_2023": {
-              "value": 5212,
-              "pct": 6.3,
+              "value": 5113,
+              "pct": 6.17,
               "badge": "strong",
-              "source_url": "https://www.businesswire.com/news/home/20230427005856/en/LTIMindtree-Reports-Strong-FY23",
+              "source_url": "https://www.businesswire.com/news/home/20230427005574/en/LTIMindtree-Reports-Strong-FY23",
               "additional_source_urls": [],
-              "baseline_headcount": 82738,
+              "baseline_headcount": 82837,
               "baseline_date": "2023-03-31"
             },
             "30_days_ago": {
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.ltm.com",
+              "source_url": "https://www.ltm.com/content/dam/ltimcorporatewebsite/annual-report-2026/banner-mob.webp",
               "additional_source_urls": [],
               "baseline_headcount": 87950,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Cognizant": {
           "current": 359900,
           "data_date": "2026-09-30",
-          "source_url": "https://investors.cognizant.com/Financials/quarterly-results/default.aspx",
+          "source_url": "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/Cognizant-Reports-Third-Quarter-2026-Results.pdf",
           "additional_source_urls": [
-            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001058290/000105829026000219/ctsh-20260930.htm"
-          ],
-          "notes": "Q3 2026 earnings release and Form 10-Q report total headcount of 359,900 as of September 30, 2026.",
-          "source_urls": [
             "https://investors.cognizant.com/Financials/quarterly-results/default.aspx"
+          ],
+          "notes": "Q3 2026 earnings release and corporate factsheet reporting approximately 359,900 employees as of September 30, 2026.",
+          "source_urls": [
+            "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/Cognizant-Reports-Third-Quarter-2026-Results.pdf"
           ],
           "changes": {
             "1_year_ago": {
-              "value": 7317,
-              "pct": 2.08,
+              "value": 8300,
+              "pct": 2.36,
               "badge": "neutral",
-              "source_url": "https://investors.cognizant.com/Financials/quarterly-results/default.aspx",
+              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm",
               "additional_source_urls": [
-                "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001058290/000105829026000008/ctsh-20251231.htm"
+                "https://investors.cognizant.com/Financials/quarterly-results/default.aspx"
               ],
-              "baseline_headcount": 352583,
+              "baseline_headcount": 351600,
               "baseline_date": "2025-12-31"
             },
             "q1_2023": {
@@ -120,9 +120,7 @@
               "pct": 2.39,
               "badge": "neutral",
               "source_url": "https://investors.cognizant.com/Financials/quarterly-results/default.aspx",
-              "additional_source_urls": [
-                "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001058290/000105829023000043/ctsh-20230331.htm"
-              ],
+              "additional_source_urls": [],
               "baseline_headcount": 351500,
               "baseline_date": "2023-03-31"
             },
@@ -130,113 +128,113 @@
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://investors.cognizant.com/Financials/quarterly-results/default.aspx",
+              "source_url": "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/Cognizant-Reports-Third-Quarter-2026-Results.pdf",
               "additional_source_urls": [
-                "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001058290/000105829026000219/ctsh-20260930.htm"
+                "https://investors.cognizant.com/Financials/quarterly-results/default.aspx"
               ],
               "baseline_headcount": 359900,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Infosys": {
           "current": 332542,
           "data_date": "2026-09-30",
-          "source_url": "https://www.infosys.com",
+          "source_url": "https://www.ndtvprofit.com/business/infosys-q2-attrition-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires",
           "additional_source_urls": [
-            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMI_kt3UzRGP99xuxYn9VkR6TuhTWCS2D-Cxjr9PhU9KNpgLksc0PexDIyabz0oxCgCG91vV28cXrrfDv3WuXv7N9hWOUQz9_LdJK_mq5yKcSP1cc90M-fOCoV4zgnomVT_BLL0gtkRlCViZOof-eSWJiQjLOuuIZLerdfZiMZykTOqctcXT-eH4T3-aPlslOj"
+            "https://www.infosys.com/investors/reports-filings/quarterly-results/2027/q2.html"
           ],
-          "notes": "Q2 FY27 earnings report / fact sheet reporting total headcount of 332,542 as of September 30, 2026.",
+          "notes": "Q2 FY27 quarterly report / earnings release as of September 30, 2026",
           "source_urls": [
-            "https://www.infosys.com"
+            "https://www.ndtvprofit.com/business/infosys-q2-attrition-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires"
           ],
           "changes": {
             "1_year_ago": {
-              "value": 14754,
-              "pct": 4.64,
+              "value": -4492,
+              "pct": -1.33,
               "badge": "neutral",
-              "source_url": "https://www.infosys.com",
+              "source_url": "https://www.thehindubusinessline.com/info-tech/infosys-adds-5000-employees-in-december-quarter-headcount-stands-at-337-lakh/article69103000.ece",
               "additional_source_urls": [
-                "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCAyHZen-4h-gAkgyh08W4r8OlPO4gPhFqXkVsT614z3rzhSyb_WvvGCQScMl1-afeIHbJ-vab7AoZi5IZb7irIQlRbQBlKIx1JM8WLWBKPHZzTZUTLjj8kFHsWDsoXYiodN8rCUeEV_joF84BuRCUC1MU-QeyJtj5wkGxFaFaFf50VTWsYUENhHbUqtE942G_xoQouz7J02zmNSE8A=="
+                "https://www.infosys.com/investors/reports-filings/quarterly-results/2026/q3.html"
               ],
-              "baseline_headcount": 317788,
-              "baseline_date": "2025-09-30"
+              "baseline_headcount": 337034,
+              "baseline_date": "2025-12-31"
             },
             "q1_2023": {
-              "value": -10692,
-              "pct": -3.12,
+              "value": -3752,
+              "pct": -1.12,
               "badge": "neutral",
-              "source_url": "https://www.infosys.com",
+              "source_url": "https://www.thehindu.com/business/Industry/infosys-q1-net-profit-up-11-at-5945-crore-lowers-full-year-revenue-guidance/article67102657.ece",
               "additional_source_urls": [
-                "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUXDHyK3NZ_JgscLZ6cKe5HYDL3EO2SWSMmMRXS3T8sh54k4y7tPawZlbRhixdt-RPA6fT0LwU50zcM7Zc3nc_-lejn6I914U095FdAhP_3Kpef0TJrOl-j0ZKSQBIy7MjWmpHlbbpXwf6L48ifRiFZRn_lXm7bOxx_XG_vsy7jaBn--_U_0pVpKwgVaVSLBxOgJr6_IvaGDBJwc2xgms="
+                "https://www.infosys.com/investors/reports-filings/quarterly-results/2024/q1.html"
               ],
-              "baseline_headcount": 343234,
-              "baseline_date": "2023-03-31"
+              "baseline_headcount": 336294,
+              "baseline_date": "2023-06-30"
             },
             "30_days_ago": {
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.infosys.com",
-              "additional_source_urls": [
-                "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMI_kt3UzRGP99xuxYn9VkR6TuhTWCS2D-Cxjr9PhU9KNpgLksc0PexDIyabz0oxCgCG91vV28cXrrfDv3WuXv7N9hWOUQz9_LdJK_mq5yKcSP1cc90M-fOCoV4zgnomVT_BLL0gtkRlCViZOof-eSWJiQjLOuuIZLerdfZiMZykTOqctcXT-eH4T3-aPlslOj"
-              ],
+              "source_url": "https://www.ndtvprofit.com/business/infosys-q2-attrition-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires",
+              "additional_source_urls": [],
               "baseline_headcount": 332542,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "TCS": {
-          "current": 584519,
-          "data_date": "2026-03-31",
-          "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/home/hero-carousel/ir-annocement.png",
+          "current": 582163,
+          "data_date": "2025-12-31",
+          "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/Press-Releases/tcs-house-ir-card.jpg",
           "additional_source_urls": [
-            "https://www.tcs.com/investor-relations/financial-statements-and-quarterly-results"
+            "https://economictimes.indiatimes.com/tech/information-tech/tcs-headcount-drops-by-11000-in-q3-after-19000-in-last-quarter/articleshow/106895821.cms"
           ],
-          "notes": "Q4 FY26 earnings report / annual report data ending March 31, 2026, reporting total headcount of 584,519.",
+          "notes": "Q3 FY26 quarterly financial results/factsheet ending December 31, 2025",
           "source_urls": [
-            "https://www.tcs.com/content/dam/global-tcs/en/images/home/hero-carousel/ir-annocement.png"
+            "https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/Press-Releases/tcs-house-ir-card.jpg"
           ],
           "changes": {
             "1_year_ago": {
-              "value": -23460,
-              "pct": -3.86,
+              "value": -25191,
+              "pct": -4.15,
               "badge": "neutral",
-              "source_url": "https://www.tcs.com/investor-relations/financial-statements-and-quarterly-results",
-              "additional_source_urls": [],
-              "baseline_headcount": 607979,
-              "baseline_date": "2025-03-31"
+              "source_url": "https://www.thestatesman.com/business/tcs-reports-employee-headcount-drop-by-5370-in-q3-1503378370.html",
+              "additional_source_urls": [
+                "https://www.tcs.com/content/dam/global-tcs/en/pdf/investors/financial-results/ky2024-25/q3/financial-results-q3-fy25.pdf"
+              ],
+              "baseline_headcount": 607354,
+              "baseline_date": "2024-12-31"
             },
             "q1_2023": {
-              "value": -30276,
-              "pct": -4.92,
-              "badge": "neutral",
-              "source_url": "https://www.tcs.com/investor-relations/financial-statements-and-quarterly-results",
+              "value": -33155,
+              "pct": -5.39,
+              "badge": "reasonably_weak",
+              "source_url": "https://www.livemint.com/companies/news/tcs-attrition-rate-declines-to-17-8-523-employees-hired-in-april-june-quarter-11689155554316.html",
               "additional_source_urls": [],
-              "baseline_headcount": 614795,
-              "baseline_date": "2023-03-31"
+              "baseline_headcount": 615318,
+              "baseline_date": "2023-06-30"
             },
             "30_days_ago": {
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/home/hero-carousel/ir-annocement.png",
+              "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/Press-Releases/tcs-house-ir-card.jpg",
               "additional_source_urls": [],
-              "baseline_headcount": 584519,
-              "baseline_date": "2026-11-19"
+              "baseline_headcount": 582163,
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Tech Mahindra": {
           "current": 152206,
           "data_date": "2026-09-30",
-          "source_url": "https://www.stockanalysis.com/stocks/techm/employees/",
+          "source_url": "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-q2-results-profit-jumps-33-announces-rs-15-dividend-and-11-bonus-issue-12845601.html",
           "additional_source_urls": [
-            "https://www.cnbctv18.com/market/tech-mahindra-adds-nearly-5500-employees-in-q2-highest-quarterly-addition-in-two-years-19500051.htm"
-          ],
-          "notes": "Q2 FY27 earnings report / quarterly filing as of September 30, 2026 reporting total headcount of 152,206.",
-          "source_urls": [
             "https://www.stockanalysis.com/stocks/techm/employees/"
+          ],
+          "notes": "Q2 FY27 earnings report as of September 30, 2026, stating total headcount at 152,206.",
+          "source_urls": [
+            "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-q2-results-profit-jumps-33-announces-rs-15-dividend-and-11-bonus-issue-12845601.html"
           ],
           "changes": {
             "1_year_ago": {
@@ -244,74 +242,78 @@
               "pct": 1.73,
               "badge": "neutral",
               "source_url": "https://www.thepeoplesboard.com/tech-mahindra-headcount-down-by-3098-in-q3-fy26/",
-              "additional_source_urls": [],
+              "additional_source_urls": [
+                "https://www.stockanalysis.com/stocks/techm/employees/"
+              ],
               "baseline_headcount": 149616,
               "baseline_date": "2025-12-31"
             },
             "q1_2023": {
-              "value": -5829,
-              "pct": -3.69,
+              "value": -194,
+              "pct": -0.13,
               "badge": "neutral",
-              "source_url": "https://www.techmahindra.com/en-in/investors/financial-highlights/",
-              "additional_source_urls": [],
-              "baseline_headcount": 158035,
-              "baseline_date": "2022-06-30"
-            },
-            "30_days_ago": {
-              "value": 0,
-              "pct": 0.0,
-              "badge": "neutral",
-              "source_url": "https://www.stockanalysis.com/stocks/techm/employees/",
-              "additional_source_urls": [],
-              "baseline_headcount": 152206,
-              "baseline_date": "2026-11-19"
-            }
-          }
-        },
-        "Wipro": {
-          "current": 236328,
-          "data_date": "2026-09-30",
-          "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q2fy27.pdf",
-          "additional_source_urls": [
-            "https://www.wipro.com/content/dam/nexus/en/newsroom/press-releases/2023/wipro-press-conference-q2-fy-2023-2024-1896x590.jpg"
-          ],
-          "notes": "Q2 FY27 quarterly datasheet / earnings report total headcount as of September 30, 2026.",
-          "source_urls": [
-            "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q2fy27.pdf"
-          ],
-          "changes": {
-            "1_year_ago": {
-              "value": -5693,
-              "pct": -2.35,
-              "badge": "neutral",
-              "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q3fy26.pdf",
-              "additional_source_urls": [],
-              "baseline_headcount": 242021,
-              "baseline_date": "2025-12-31"
-            },
-            "q1_2023": {
-              "value": -20593,
-              "pct": -8.02,
-              "badge": "reasonably_weak",
-              "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2023/datasheet-q4fy23.pdf",
-              "additional_source_urls": [],
-              "baseline_headcount": 256921,
+              "source_url": "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-total-headcount-down-4668-attrition-eases-to-15-10444981.html",
+              "additional_source_urls": [
+                "https://www.stockanalysis.com/stocks/techm/employees/"
+              ],
+              "baseline_headcount": 152400,
               "baseline_date": "2023-03-31"
             },
             "30_days_ago": {
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/financial-results/2026/datasheet-q2fy27.pdf",
+              "source_url": "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-q2-results-profit-jumps-33-announces-rs-15-dividend-and-11-bonus-issue-12845601.html",
+              "additional_source_urls": [],
+              "baseline_headcount": 152206,
+              "baseline_date": "2026-11-20"
+            }
+          }
+        },
+        "Wipro": {
+          "current": 236328,
+          "data_date": "2026-09-30",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg",
+          "additional_source_urls": [
+            "https://www.indiantelevision.com/companies/it/wipro-sheds-6716-employees-as-q2-profit-falls-19-per-cent-261017"
+          ],
+          "notes": "Q2 FY27 quarterly report / datasheet total headcount ending September 30, 2026.",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg"
+          ],
+          "changes": {
+            "1_year_ago": {
+              "value": -5693,
+              "pct": -2.35,
+              "badge": "neutral",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg",
+              "additional_source_urls": [],
+              "baseline_headcount": 242021,
+              "baseline_date": "2025-12-31"
+            },
+            "q1_2023": {
+              "value": -12485,
+              "pct": -5.02,
+              "badge": "reasonably_weak",
+              "source_url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2023/annual-report-2023.pdf",
+              "additional_source_urls": [],
+              "baseline_headcount": 248813,
+              "baseline_date": "2023-03-31"
+            },
+            "30_days_ago": {
+              "value": 0,
+              "pct": 0.0,
+              "badge": "neutral",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg",
               "additional_source_urls": [],
               "baseline_headcount": 236328,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         }
       },
       "aggregate_badge": "neutral",
-      "net_headcount_pct_yoy": -0.027213297828378835
+      "net_headcount_pct_yoy": -0.9703599153140439
     }
   },
   "medium_end": {
@@ -320,20 +322,20 @@
         "Microsoft": {
           "current": 223000,
           "data_date": "2026-06-30",
-          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000035/msft-20260630.htm",
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm",
           "additional_source_urls": [
-            "https://news.microsoft.com/wp-content/uploads/2026/07/FY26Q4_Earnings_Release.pdf"
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm"
           ],
-          "notes": "Fiscal year 2026 Form 10-K reported approximately 223,000 full-time employees as of June 30, 2026.",
+          "notes": "FY 2026 Form 10-K filing reports approximately 223,000 full-time employees as of June 30, 2026.",
           "source_urls": [
-            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000035/msft-20260630.htm"
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm"
           ],
           "changes": {
             "1_year_ago": {
               "value": -5000,
               "pct": -2.19,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901925000024/msft-20250630.htm",
+              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/25000032/msft-20250630.htm",
               "additional_source_urls": [],
               "baseline_headcount": 228000,
               "baseline_date": "2025-06-30"
@@ -342,7 +344,7 @@
               "value": 2000,
               "pct": 0.9,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901922000041/msft-20220630.htm",
+              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/23000057/msft-20230630.htm",
               "additional_source_urls": [],
               "baseline_headcount": 221000,
               "baseline_date": "2023-03-31"
@@ -351,32 +353,32 @@
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/000078901926000035/msft-20260630.htm",
+              "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm",
               "additional_source_urls": [],
               "baseline_headcount": 223000,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Meta": {
           "current": 66775,
           "data_date": "2026-09-30",
-          "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680126000078/meta-20260930.htm",
           "additional_source_urls": [
-            "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000132680126000085/meta-20260930.htm"
-          ],
-          "notes": "Q3 2026 Form 10-Q filing reports headcount was 66,775 as of September 30, 2026, reflecting the absorption of the May 2026 reduction of approximately 8,000 employees.",
-          "source_urls": [
             "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+          ],
+          "notes": "Q3 2026 Form 10-Q filing reported headcount of 66,775 as of September 30, 2026.",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680126000078/meta-20260930.htm"
           ],
           "changes": {
             "1_year_ago": {
               "value": -12090,
               "pct": -15.33,
               "badge": "weak",
-              "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results---Meta-Investor-Relations/default.aspx",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
               "additional_source_urls": [
-                "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+                "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
               ],
               "baseline_headcount": 78865,
               "baseline_date": "2025-12-31"
@@ -385,9 +387,9 @@
               "value": -10339,
               "pct": -13.41,
               "badge": "weak",
-              "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-First-Quarter-2023-Results/default.aspx",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000067/meta-20230331.htm",
               "additional_source_urls": [
-                "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000067/meta-20230331.htm"
+                "https://investor.fb.com/investor-news/press-release-details/2023/Meta-Reports-First-Quarter-2023-Results/default.aspx"
               ],
               "baseline_headcount": 77114,
               "baseline_date": "2023-03-31"
@@ -396,32 +398,30 @@
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
-              "additional_source_urls": [
-                "https://www.sec.gov/ix?doc=/Archives/edgar/data/1326801/000132680126000085/meta-20260930.htm"
-              ],
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680126000078/meta-20260930.htm",
+              "additional_source_urls": [],
               "baseline_headcount": 66775,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Apple": {
           "current": 167000,
           "data_date": "2026-09-26",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg",
+          "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
           "additional_source_urls": [
             "https://investor.apple.com/sec-filings/default.aspx"
           ],
-          "notes": "FY2026 Form 10-K reported approximately 167,000 full-time equivalent employees as of September 26, 2026.",
+          "notes": "FY 2026 Form 10-K filed in November 2026 reporting approximately 167,000 full-time equivalent employees as of September 26, 2026.",
           "source_urls": [
-            "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg"
+            "https://www.sec.gov/edgar/browse/?CIK=320193"
           ],
           "changes": {
             "1_year_ago": {
               "value": 1000,
               "pct": 0.6,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927_g2.jpg",
+              "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
               "additional_source_urls": [
                 "https://investor.apple.com/sec-filings/default.aspx"
               ],
@@ -432,7 +432,7 @@
               "value": 6000,
               "pct": 3.73,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg",
+              "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
               "additional_source_urls": [
                 "https://investor.apple.com/sec-filings/default.aspx"
               ],
@@ -443,53 +443,55 @@
               "value": 0,
               "pct": 0.0,
               "badge": "neutral",
-              "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930_g2.jpg",
+              "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
               "additional_source_urls": [
                 "https://investor.apple.com/sec-filings/default.aspx"
               ],
               "baseline_headcount": 167000,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         },
         "Amazon": {
-          "current": 350000,
-          "data_date": "2026-09-30",
-          "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK16dMZMTD_y8omV6OrCx2mgF5ensO3Nwdvb3-M37ePaHeNsK2EQr6nMWN415H9rCS7Nqyf2woC-LCgp_WeFLIjwsudSnq4jA8QO_NVg5By6qWpj-g-e8SSwT3aFbDgTpz8-2AFsJmoiQrIR7TdiROOM0CuY8=",
+          "current": 355000,
+          "data_date": "2026-12-03",
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
           "additional_source_urls": [
-            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP7o_W8stvWan3R3p339MVLe_gCaxABP8xJOm3Y20kXnHIuxQYWZkSQcQXK68uX64rbK_5UG9KRXJC2r3E7NDZ803PjzoE_opGaFX-zrg2T2MBjEq6Oe1XgjlIyxtf4JpvjUescp_UU8PLB5NmQEUFHUs="
+            "https://www.foxbusiness.com/markets/amazon-cuts-white-collar-jobs-across-kindle-books-hr-units-during-annual-cloud-conference"
           ],
-          "notes": "Estimated corporate/white-collar employee count based on third-party analytical breakdowns scaling total direct employees (~1.59 million per Q3 2026 reporting).",
+          "notes": "Estimated corporate headcount base (~355,000) minus minor December 2026 restructuring cuts (~1,000 workers announced Dec 3, 2026)",
           "source_urls": [
-            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK16dMZMTD_y8omV6OrCx2mgF5ensO3Nwdvb3-M37ePaHeNsK2EQr6nMWN415H9rCS7Nqyf2woC-LCgp_WeFLIjwsudSnq4jA8QO_NVg5By6qWpj-g-e8SSwT3aFbDgTpz8-2AFsJmoiQrIR7TdiROOM0CuY8="
+            "https://www.sec.gov/edgar/searchedgar/companysearch"
           ],
           "changes": {
             "1_year_ago": {
-              "value": 0,
-              "pct": 0.0,
+              "value": 5000,
+              "pct": 1.43,
               "badge": "neutral",
-              "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1k1n0_5qLaKbM25gr-pnGrzY0YkWgVxf0sRkqzEmsXTsyjDMbS6qZ-DuspK7ts0ake0GdkmAMz2UBp_9UxGl1A488Dd6fEuWV0vMK6VPubFk4jjcuiCeLBEFba0JvnUE6VIdeO_k=",
-              "additional_source_urls": [],
+              "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+              "additional_source_urls": [
+                "https://www.fool.com/investing/2025/10/28/amazon-announces-a-4-workforce-reduction-cutting-14/"
+              ],
               "baseline_headcount": 350000,
               "baseline_date": "2025-12-31"
             },
             "q1_2023": {
-              "value": -35000,
-              "pct": -9.09,
+              "value": -30000,
+              "pct": -7.79,
               "badge": "reasonably_weak",
-              "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsoHoEHHKCR3u8ungM1oLmKhevcxxw6wR_SJ7uP-D4Hu3PjIALrDTkHShG-n2ZSrY24G6C26HqQPLLf0Ihje_7R9zuXcEBt95ekk-bGgLbeYg2JLlNBtM3WHaUNcC9jtNrP1l2SWh9",
+              "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
               "additional_source_urls": [],
               "baseline_headcount": 385000,
               "baseline_date": "2023-03-31"
             },
             "30_days_ago": {
-              "value": 0,
-              "pct": 0.0,
+              "value": -1000,
+              "pct": -0.28,
               "badge": "neutral",
-              "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP7o_W8stvWan3R3p339MVLe_gCaxABP8xJOm3Y20kXnHIuxQYWZkSQcQXK68uX64rbK_5UG9KRXJC2r3E7NDZ803PjzoE_opGaFX-zrg2T2MBjEq6Oe1XgjlIyxtf4JpvjUescp_UU8PLB5NmQEUFHUs=",
+              "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
               "additional_source_urls": [],
-              "baseline_headcount": 350000,
-              "baseline_date": "2026-11-19"
+              "baseline_headcount": 356000,
+              "baseline_date": "2026-11-20"
             }
           }
         },
@@ -498,9 +500,9 @@
           "data_date": "2026-01-25",
           "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
           "additional_source_urls": [
-            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjq547p6YLB7wY0PNV-Z9i4srtIjxAT8A5lRCWE5ewYFlgrNs5XvSL-Ix9BWrbFEo9lsXGPICC1qNApa4XztxCvihxP-eZIcaz4L8fnqp_0kvdieKNMqWJ-ePCb7SDPTY8"
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126_g2.jpg"
           ],
-          "notes": "Form 10-K for the fiscal year ended January 25, 2026 reporting 42,000 employees.",
+          "notes": "Fiscal year 2026 10-K filing reports approximately 42,000 employees as of January 25, 2026.",
           "source_urls": [
             "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg"
           ],
@@ -509,10 +511,8 @@
               "value": 6000,
               "pct": 16.67,
               "badge": "strong",
-              "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2pbg8mArlGm1bOnwK3PZRAjrjXDuHlnLzzIgvDYjj5P0ikfNpucAsLy-Z4dtD2ITpFER4gKEo3GXdeNVdqO2zsoTZaEBKjHhHtZOyCVzhXyWqAjb5tABSojEs2duusWmfCIi7QuJ3s1bVkrg2RA6fk8B0LxTgJ3YQ2bR-mfnjarcV7qIh01M8RcUUA6XKTx0mpsh9h5GBl3rpRxM=",
-              "additional_source_urls": [
-                "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjq547p6YLB7wY0PNV-Z9i4srtIjxAT8A5lRCWE5ewYFlgrNs5XvSL-Ix9BWrbFEo9lsXGPICC1qNApa4XztxCvihxP-eZIcaz4L8fnqp_0kvdieKNMqWJ-ePCb7SDPTY8"
-              ],
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126_g2.jpg",
+              "additional_source_urls": [],
               "baseline_headcount": 36000,
               "baseline_date": "2025-01-26"
             },
@@ -520,10 +520,8 @@
               "value": 15804,
               "pct": 60.33,
               "badge": "strong",
-              "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_wYCMPsFuOh69fFiWhzpORt-prlO6t5iCQVhxxpc_lnKkuf0OI5dAY_R_4wZgXsxO2v3C0GuoEq8Yd69vVhrLz142yHQc7zpolVe43orawQyYCWWq8VAUEiSLQUD-elFkKyE_43JfrrTWZRH3hYJNRafeTuvh3IdDQ2GQKYRy4ILoq3oqBJrMV_RfuTUig3C9zleAlCI_pjT3Jhk=",
-              "additional_source_urls": [
-                "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjq547p6YLB7wY0PNV-Z9i4srtIjxAT8A5lRCWE5ewYFlgrNs5XvSL-Ix9BWrbFEo9lsXGPICC1qNApa4XztxCvihxP-eZIcaz4L8fnqp_0kvdieKNMqWJ-ePCb7SDPTY8"
-              ],
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129_g2.jpg",
+              "additional_source_urls": [],
               "baseline_headcount": 26196,
               "baseline_date": "2023-01-29"
             },
@@ -534,33 +532,33 @@
               "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
               "additional_source_urls": [],
               "baseline_headcount": 42000,
-              "baseline_date": "2026-11-19"
+              "baseline_date": "2026-11-20"
             }
           }
         }
       },
       "aggregate_badge": "neutral",
-      "net_headcount_pct_yoy": -1.1748062850389758
+      "net_headcount_pct_yoy": -0.5926426155449342
     }
   },
   "high_end": {
     "job_postings": {
       "companies": {
         "Anthropic": {
-          "current": 351,
-          "collection_date": "2026-12-19",
+          "current": 346,
+          "collection_date": "2026-12-20",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids",
           "changes": {
             "30_days_ago": {
-              "value": -31,
+              "value": -30,
               "badge": "weak",
-              "baseline_jobs": 382,
-              "baseline_date": "2026-11-19",
+              "baseline_jobs": 376,
+              "baseline_date": "2026-11-20",
               "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
               "is_estimate": false,
-              "tooltip": "Baseline: 2026-11-19. No cited technical-job count found within seven days of the target date."
+              "tooltip": "Baseline: 2026-11-20. No cited technical-job count found within seven days of the target date."
             },
             "1_year_ago": {
               "value": null,
@@ -580,7 +578,7 @@
   },
   "stock_index": {
     "current_value": 65.22,
-    "baseline_date": "2025-12-19",
+    "baseline_date": "2025-12-20",
     "changes": {
       "30_day": -23.77,
       "1_year": -34.78
@@ -653,19 +651,19 @@
       "aggregate_badge": "collapsing"
     }
   },
-  "ai_summary": "While the Indeed Software Dev Index shows strong 1-year growth (22.71%) with steady 30-day gains (0.87%), developer anxiety is mounting elsewhere. IT consultancy stocks are collapsing (-34.78% YoY, -23.77% 30-day), signaling investors expect AI to automate outsourced IT. Meanwhile, Big Tech headcount remains mixed (Meta down 15.33% YoY but flat over 30 days), and Anthropic\u2019s 30-day drop of 31 open roles hints at an Anthropic cutting 31 open roles in a month proves even the AI companies are running out of excuses to hire humans to build the things that replace humans.",
+  "ai_summary": "While Indeed job postings show strong yearly growth (+22.73%) and steady 30-day gains (+0.82%), IT consultancy stocks are collapsing (-23.77% in 30 days, -34.78% yearly), signaling AI disruption fears for outsourcing. Big Tech headcount changes remain mostly normal (-2% to +1%), showing no massive labor slashing. However, AI labs like Anthropic show a recent 30-day pullback (-30 postings), suggesting a cooling in hyper-aggressive talent hoarding. IT consultancy stocks are collapsing nearly 35% annually because companies realized an LLM can write boilerplate enterprise Java just as apathetically as an offshore outsourcing firm.",
   "indeed_index": {
-    "current_value": 122.71,
+    "current_value": 122.73,
     "date": "2026-12-11",
     "series_id": "IHLIDXUSTPSOFTDEVE",
     "source_url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
     "changes": {
       "30_day": {
-        "pct": 0.87,
+        "pct": 0.82,
         "badge": "neutral"
       },
       "1_year": {
-        "pct": 22.71,
+        "pct": 22.73,
         "badge": "strong"
       },
       "q1_2023": {
@@ -681,11 +679,11 @@
       "source_url": "https://fred.stlouisfed.org/series/IHLIDXUS",
       "changes": {
         "30_day": {
-          "pct": null,
+          "pct": -0.16,
           "badge": "neutral"
         },
         "1_year": {
-          "pct": 4.02,
+          "pct": 3.77,
           "badge": "neutral"
         },
         "q1_2023": {
@@ -697,11 +695,11 @@
     "relative_to_market": {
       "changes": {
         "30_day": {
-          "pct": null,
+          "pct": 0.98,
           "badge": "neutral"
         },
         "1_year": {
-          "pct": 18.69,
+          "pct": 18.96,
           "badge": "strong"
         },
         "q1_2023": {

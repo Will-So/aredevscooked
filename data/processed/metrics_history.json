@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-19T14:01:09.309271+00:00"
+    "last_updated": "2026-12-20T14:21:31.765702+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -35211,6 +35211,167 @@
         "Anthropic": {
           "total_technical_jobs": 351,
           "collection_date": "2026-12-19",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 82.4296010714,
+        "date": "2026-12-11"
+      },
+      "total_indeed_index": {
+        "value": 107.4717310339,
+        "date": "2026-12-11"
+      }
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T14:21:31.765661+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1446.1,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 59.71,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 12.01,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2540.0,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 960.8,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.1,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 727.39,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230300,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.livemint.com/lm-img/img/2026/10/12/382x214/HCL_Tech_Q2_1791806237133_FVBw_1791806237494_voEz_f5090df3-e65a-4371-87e1-f8b452ac016a_V4yx.png"
+          ],
+          "source_url": "https://www.livemint.com/lm-img/img/2026/10/12/382x214/HCL_Tech_Q2_1791806237133_FVBw_1791806237494_voEz_f5090df3-e65a-4371-87e1-f8b452ac016a_V4yx.png",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 87950,
+          "data_date": "2026-03-31",
+          "source_urls": [
+            "https://www.ltm.com/content/dam/ltimcorporatewebsite/annual-report-2026/banner-mob.webp"
+          ],
+          "source_url": "https://www.ltm.com/content/dam/ltimcorporatewebsite/annual-report-2026/banner-mob.webp",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/Cognizant-Reports-Third-Quarter-2026-Results.pdf"
+          ],
+          "source_url": "https://cognizant.q4cdn.com/123993165/files/doc_financials/2026/q3/Cognizant-Reports-Third-Quarter-2026-Results.pdf",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 332542,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.ndtvprofit.com/business/infosys-q2-attrition-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires"
+          ],
+          "source_url": "https://www.ndtvprofit.com/business/infosys-q2-attrition-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 582163,
+          "data_date": "2025-12-31",
+          "source_urls": [
+            "https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/Press-Releases/tcs-house-ir-card.jpg"
+          ],
+          "source_url": "https://www.tcs.com/content/dam/global-tcs/en/images/who-we-are/Press-Releases/tcs-house-ir-card.jpg",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 152206,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-q2-results-profit-jumps-33-announces-rs-15-dividend-and-11-bonus-issue-12845601.html"
+          ],
+          "source_url": "https://www.moneycontrol.com/news/business/earnings/tech-mahindra-q2-results-profit-jumps-33-announces-rs-15-dividend-and-11-bonus-issue-12845601.html",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526426841/g188224dsp5.jpg",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000789019/26000030/msft-20260630.htm",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680126000078/meta-20260930.htm"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680126000078/meta-20260930.htm",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/edgar/browse/?CIK=320193"
+          ],
+          "source_url": "https://www.sec.gov/edgar/browse/?CIK=320193",
+          "confidence": "high"
+        },
+        "Amazon": {
+          "headcount": 355000,
+          "data_date": "2026-12-03",
+          "source_urls": [
+            "https://www.sec.gov/edgar/searchedgar/companysearch"
+          ],
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "confidence": "medium"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 346,
+          "collection_date": "2026-12-20",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
