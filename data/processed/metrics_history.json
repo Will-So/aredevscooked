@@ -2,7 +2,7 @@
   "metadata": {
     "description": "Daily snapshots of market data",
     "first_snapshot": "2025-12-26",
-    "last_updated": "2026-12-25T15:38:16.683084+00:00"
+    "last_updated": "2026-12-26T14:51:03.006641+00:00"
   },
   "snapshots": {
     "2025-12-26": {
@@ -36168,6 +36168,167 @@
         "Anthropic": {
           "total_technical_jobs": 363,
           "collection_date": "2026-12-25",
+          "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+          "additional_source_urls": [],
+          "collection_method": "greenhouse_classified_ids"
+        }
+      },
+      "indeed_index": {
+        "value": 82.4296010714,
+        "date": "2026-12-11"
+      },
+      "total_indeed_index": {
+        "value": 107.4717310339,
+        "date": "2026-12-11"
+      }
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T14:51:03.006621+00:00",
+      "stock_prices": {
+        "HCLTech": {
+          "price": 1394.0,
+          "ticker": "HCLTECH.NS"
+        },
+        "Cognizant": {
+          "price": 60.64,
+          "ticker": "CTSH"
+        },
+        "Infosys": {
+          "price": 11.93,
+          "ticker": "INFY"
+        },
+        "TCS": {
+          "price": 2474.9,
+          "ticker": "TCS.NS"
+        },
+        "Tech Mahindra": {
+          "price": 890.7,
+          "ticker": "TECHM.NS"
+        },
+        "Wipro": {
+          "price": 2.05,
+          "ticker": "WIT"
+        },
+        "S&P 500": {
+          "price": 740.23,
+          "ticker": "SPY"
+        }
+      },
+      "headcounts": {
+        "HCLTech": {
+          "headcount": 230339,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.peoplematters.in/article/talent-acquisition/hcltech-attrition-rises-to-128-as-headcount-grows-by-6450-in-q2-47526"
+          ],
+          "source_url": "https://www.peoplematters.in/article/talent-acquisition/hcltech-attrition-rises-to-128-as-headcount-grows-by-6450-in-q2-47526",
+          "confidence": "high"
+        },
+        "LTIMindtree": {
+          "headcount": 87950,
+          "data_date": "2026-03-31",
+          "source_urls": [
+            "https://www.ltimindtree.com/investors/financial-results-reports/"
+          ],
+          "source_url": "https://www.ltimindtree.com/investors/financial-results-reports/",
+          "confidence": "high"
+        },
+        "Cognizant": {
+          "headcount": 359900,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://cognizant.q4cdn.com/123993165/files/design/cog_prim_lg_hrz_rgb_pos_2022.svg"
+          ],
+          "source_url": "https://cognizant.q4cdn.com/123993165/files/design/cog_prim_lg_hrz_rgb_pos_2022.svg",
+          "confidence": "high"
+        },
+        "Infosys": {
+          "headcount": 332542,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.ndtvprofit.com/business/infosys-q2-atrittion-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires"
+          ],
+          "source_url": "https://www.ndtvprofit.com/business/infosys-q2-atrittion-falls-to-127-headcount-rises-to-333-lakh-on-8000-new-fresher-hires",
+          "confidence": "high"
+        },
+        "TCS": {
+          "headcount": 598056,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.tcs.com/content/dam/global-tcs/en/pdf/investors/financial-results/2026-27/q2/financial-results-statement-factsheet.pdf"
+          ],
+          "source_url": "https://www.tcs.com/content/dam/global-tcs/en/pdf/investors/financial-results/2026-27/q2/financial-results-statement-factsheet.pdf",
+          "confidence": "high"
+        },
+        "Tech Mahindra": {
+          "headcount": 147623,
+          "data_date": "2026-03-31",
+          "source_urls": [
+            "https://www.livemint.com/companies/news/tech-mahindra-q4-results-headcount-falls-by-1-993-as-it-giant-pushes-for-ai-driven-efficiency-11776929944747.html"
+          ],
+          "source_url": "https://www.livemint.com/companies/news/tech-mahindra-q4-results-headcount-falls-by-1-993-as-it-giant-pushes-for-ai-driven-efficiency-11776929944747.html",
+          "confidence": "high"
+        },
+        "Wipro": {
+          "headcount": 236328,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.wipro.com"
+          ],
+          "source_url": "https://www.wipro.com",
+          "confidence": "high"
+        },
+        "Microsoft": {
+          "headcount": 223000,
+          "data_date": "2026-06-30",
+          "source_urls": [
+            "https://www.sec.gov/ix?doc=/Archives/edgar/data/789019/000078901926000035/msft-20260630.htm"
+          ],
+          "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/789019/000078901926000035/msft-20260630.htm",
+          "confidence": "high"
+        },
+        "Meta": {
+          "headcount": 66775,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930_g10.jpg",
+          "confidence": "high"
+        },
+        "Apple": {
+          "headcount": 167000,
+          "data_date": "2026-09-26",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "confidence": "high"
+        },
+        "Amazon": {
+          "headcount": 335000,
+          "data_date": "2026-09-30",
+          "source_urls": [
+            "https://www.sec.gov/edgar/searchedgar/companysearch"
+          ],
+          "source_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+          "confidence": "medium"
+        },
+        "NVIDIA": {
+          "headcount": 42000,
+          "data_date": "2026-01-25",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg"
+          ],
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125_g2.jpg",
+          "confidence": "high"
+        }
+      },
+      "job_postings": {
+        "Anthropic": {
+          "total_technical_jobs": 368,
+          "collection_date": "2026-12-26",
           "source_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
           "additional_source_urls": [],
           "collection_method": "greenhouse_classified_ids"
